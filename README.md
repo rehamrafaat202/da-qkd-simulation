@@ -33,8 +33,5 @@ Python 3 with the packages in `requirements.txt`. Qiskit and Qiskit Aer are need
 
 ## Software versions used for the reported results
 
-Python [version], NumPy [version], pandas [version], SciPy [version], Matplotlib [version], Qiskit [version], Qiskit Aer [version].
+Python [3.12.2], NumPy [2.3.1], pandas [2.3.1], SciPy [1.17.1], Matplotlib [3.10.3], Qiskit [2.4.0], Qiskit Aer [0.17.2].
 
-## Citation and license
-
-Code: MIT license (see `LICENSE`). Please cite the manuscript, and the archived release [Zenodo DOI to be added].
