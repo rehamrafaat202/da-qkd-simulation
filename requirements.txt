@@ -1,0 +1,10 @@
+# Core (both notebooks)
+numpy
+pandas
+matplotlib
+scipy
+# Only for the optional Qiskit validation cell at the end of model_v9.ipynb
+qiskit
+qiskit-aer
+# Before publishing, replace these lines by the exact versions used for the reported results,
+# e.g. numpy==X.Y.Z (print them with: python -c "import numpy, pandas, scipy, qiskit, qiskit_aer; print(numpy.__version__, pandas.__version__, scipy.__version__, qiskit.__version__, qiskit_aer.__version__)")
